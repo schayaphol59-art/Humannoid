@@ -1,0 +1,13 @@
+parameter,value,unit,type,source_claim_or_note
+net_cash,7.61,CNY bn,VERIFIED_FACT,C-2026-0015 (cash 7.354bn + trading financial assets 0.253bn; no borrowings; 2026-09-30)
+shares_outstanding,0.4045,bn shares,VERIFIED_FACT,C-2026-0001 (40.446m new shares = 10% of post-issue)
+market_cap_grid,"150;200;250;300",CNY bn,ESTIMATE,C-2026-0014 (observed range ~CNY 190-280bn Sep-Nov 2026; current price unverified)
+fy2025_revenue,1.699,CNY bn,VERIFIED_FACT,C-2026-0002
+fy2025_recurring_np,0.591,CNY bn,VERIFIED_FACT,C-2026-0002
+cost_of_equity_grid,"0.10;0.12;0.15",rate,ESTIMATE,CIO assumption for a high-risk CNY growth equity
+horizon_year,2035,year,ESTIMATE,10-year explicit horizon from 2025
+exit_pe,20,x,ESTIMATE,mature industrial-tech multiple at horizon (CIO assumption)
+net_margin_grid,"0.10;0.15;0.20",ratio,ESTIMATE,FY2025 recurring net margin 34.8% at peak scarcity; 9M2026 19.2%; mature hardware OEMs typically 5-15%
+humanoid_rev_share_2035,0.70,ratio,ESTIMATE,FY2025 humanoid = 51.8% of main business (C-2026-0003)
+humanoid_asp_2035_grid,"40000;60000;100000",CNY,ESTIMATE,FY2025 ASP 166k (C-2026-0005); entry models already CNY 30-85k (C-2026-0203/0205); BofA China BOM <USD17k by 2030 (batch B)
+industry_reference_2035_units,2600000,units/yr,ESTIMATE,C-2026-0016 Omdia global forecast for 2035 (snippet)

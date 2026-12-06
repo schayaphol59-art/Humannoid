@@ -1,3 +1,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# raw PDFs live in scratchpad, not the repo
+*.pdf
+*.PDF

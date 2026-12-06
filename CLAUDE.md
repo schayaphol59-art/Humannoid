@@ -28,7 +28,8 @@ Any work that does not move one of these decisions is deprioritized.
 - Classifications: VERIFIED_FACT · COMPANY_CLAIM · ESTIMATE · HYPOTHESIS · UNKNOWN.
 - Unit ladder — always state which: order → LOI → capacity → production → shipment → paid deployment → active utilization.
 - New research lands in `01_sources/staging/` first; it is reviewed, de-duplicated and merged by the integrator. Run `python3 tools/validate_registers.py` after every merge.
-- Network: this cloud container cannot reach websites directly (only package registries). Research uses the WebSearch tool / web-fetch agent. Record failures.
+- Network: the shell can reach official filing/government hosts on the environment allowlist (cninfo, SSE, SZSE, HKEX, gov.cn, MIIT, NDRC, MOF, MOST; SEC and ccgp return 403). Other sites only via the WebSearch tool (WebFetch fails). See `01_sources/access_limitations.md`. Record every failure.
+- Raw PDFs stay out of the repo (keep them in the scratchpad); commit only short text extracts of key tables under `01_sources/raw/<company>/`.
 
 ## 5. China policy protocol (P0 workstream)
 Stages: S1 strategic intent · S2 formal industrial policy · S3 budget/fund established · S4 capital actually deployed · S5 government/SOE procurement · S6 real-world industrial deployment · S7 repeat unsubsidized commercial demand · S8 sustainable profit/FCF.
@@ -57,7 +58,7 @@ A high score is never an automatic buy.
 - Value the whole company (existing business + robotics), never hypothetical robotics revenue alone.
 - Robotics revenue = industry production × content per robot × share, adjusted for price erosion, capacity, customer concentration, revenue-recognition timing.
 - Bear/base/bull + reverse DCF mandatory; every input traceable to a claim ID or labeled ESTIMATE in the model's assumptions CSV.
-- Python only in `03_economics/` and `07_valuation/models/` (pandas/numpy). No databases, dashboards or APIs.
+- Python only in `03_economics/`, `07_valuation/` and `tools/` (standard library, pandas/numpy). No databases, dashboards or APIs.
 
 ## 10. Agents
 Main session = CIO/integrator (owns hypotheses, economics, game theory, scenarios, valuation, synthesis).
