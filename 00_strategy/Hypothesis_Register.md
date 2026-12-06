@@ -128,3 +128,22 @@ For each hypothesis the investor states: own confidence (%), and "the evidence t
 | Others | — | unchanged | | | No material new evidence |
 
 Investor-level read-across: the **national-success thesis strengthened; the shareholder-return thesis for Chinese humanoid OEMs at current prices weakened.**
+
+---
+
+## Evidence update #2 — 2026-12-06 (Phase 1 batch 2: OEM filings, components, policy originals)
+
+| ID | #1 | Updated | Direction | Key evidence (claim IDs) | Note |
+|---|---|---|---|---|---|
+| H0 | 60% | 60% | = | C-2026-0147 (counter: BMW/Figure company claim), batch D customer data | Still no Tier-1 evidence of repeat productive orders; one Western company claim of production support |
+| H2 | 75% | 80% | ↑ | C-2026-0407, 0411, 0414/0415, 0433/0434 | Price collapse and capacity overshoot across almost every mechanical component |
+| H4 | 75% | 80% | ↑ | C-2026-0400/0404 (Leaderdrive GM 41.1%→~32.7%), UBTech losses & receivables (batch D), C-2026-0012 | Margin pressure now visible at OEM and component level in filings |
+| H5 | 45% | **35%** | ↓ | C-2026-0402, 0411–0415, 0420, 0433, 0445 | Mechanical "bottlenecks" are temporary; only edge compute looks structural and its TAM is tiny (C-2026-0449); thread grinders a fragile candidate |
+| H10 | 60% | 55% | ↓ | C-2026-0413, 0438, 0441, 0442, 0427 | "Concept" suppliers have immaterial humanoid revenue (0.05–0.8%); bottleneck route to second-order alpha weakened |
+| H11 | 45% | 45% | = | C-2026-0446, 0449, 0450 | Compute is the only rising-price input but small in absolute value near-term |
+| H12 | 85% | **90%** | ↑ | P-2026-0100+ (256号 scenario quotas: ≥20 per province, ≥10 per central SOE), batch F (up to 70% of H1 output to training centres, snippet), UBTech government receivables (batch D) | Policy is manufacturing S5 demand |
+| H13 | 70% | **75%** | ↑ | batch F financing & IPO queue; Unitree inventory +177% vs revenue +56%; Swancor 1,767x P/E (batch D) | Late-cycle capital signals strengthening |
+| H14 | 50% | 50% | = | batch F policy-event dates | Event study ready to run (Phase 2) |
+| Others | — | unchanged | | | |
+
+**Variant-view revision:** Phase 1 v0.1 suggested the market may be "pricing the wrong layer" with value accruing to component bottlenecks. Batch E evidence **weakens that leg**: China's scale-up is commoditising components as fast as OEMs. Remaining candidate value pools: edge compute (small), thread-grinding equipment (fragile), and — conditional on Gate A — adopters with moats. This is recorded as a change of view, not a rewrite.
