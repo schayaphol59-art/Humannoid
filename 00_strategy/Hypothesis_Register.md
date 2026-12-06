@@ -108,3 +108,23 @@ For each hypothesis the investor states: own confidence (%), and "the evidence t
 | H13 | | |
 | H14 | | |
 | China government–industry alignment creates an investable edge | | |
+
+---
+
+## Evidence update #1 — 2026-12-06 (Phase 1 batch 1; priors above are preserved)
+
+| ID | Prior | Updated | Direction | Key evidence (claim IDs) | Note |
+|---|---|---|---|---|---|
+| H0 | 55% | 60% | ↑ | C-2026-0107, C-2026-0010, P-2026-0062 | No repeat productive-use orders found; partly absence-of-evidence at an early stage |
+| H1a | 75% | 80% | ↑ | C-2026-0004, C-2026-0100/0101, P-2026-0019/0020 | China dominates production & shipments under every definition |
+| H1b | 30% | 30% | = | P-2026-0034 | Data infrastructure exists (training grounds, RoboMIND); no evidence yet of capability lead |
+| H2 | 70% | 75% | ↑ | C-2026-0005, C-2026-0204/0205, C-2026-0248–0254 | Prices falling fast; costs falling slower |
+| H4 | 70% | 75% | ↑ | C-2026-0009, C-2026-0011, C-2026-0012 | Leader's gross margin 59.7%→54.0% and recurring profit −19% YoY while revenue +56% |
+| H5 | 45% | 45% | = | C-2026-0257, C-2026-0251/0252, C-2026-0248 | Reducers commoditising; roller screws & high-end F/T sensors remain candidates |
+| H12 | 70% | 85% | ↑ | P-2026-0061/0062, C-2026-0008, C-2026-0237/0238, C-2026-0107 | ~5% of 2025 units in paid productive work (range 2–10%) |
+| H13 | 60% | 70% | ↑ | P-2026-0008 (Tier 1), C-2026-0009, P-2026-0019 vs C-2026-0108/0110, C-2026-0014 | Regulator bubble warning; production ≈2× shipments; rental −90%; listing-day +629% |
+| H10 | 55% | 60% | ↑ | C-2026-0014, C-2026-0002 | A-share leader at ~CNY 190–280bn vs FY25 revenue CNY 1.7bn (reverse DCF pending) |
+| H14 | 50% | 50% | = | — | Not yet tested |
+| Others | — | unchanged | | | No material new evidence |
+
+Investor-level read-across: the **national-success thesis strengthened; the shareholder-return thesis for Chinese humanoid OEMs at current prices weakened.**
