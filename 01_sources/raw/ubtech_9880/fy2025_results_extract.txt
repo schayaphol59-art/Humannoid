@@ -1,0 +1,317 @@
+SOURCE: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0331/2026033102607.pdf (UBTech FY2025 annual results announcement, 2026-03-31). Extracted 2026-12-06 via pdftotext; excerpts only.
+December 31, 2025 (the “Reporting Period”), together with the comparative figures for the
+year ended December 31, 2024.
+
+ FINANCIAL HIGHLIGHTS
+
+ Our revenue increased by 53.3% to RMB2,001.0 million for the year ended December
+ 31, 2025 from RMB1,305.4 million for the year ended December 31, 2024. Among these,
+ revenue from full-size embodied intelligent humanoid robot products and services grew
+ rapidly by approximately 2,203.7%, from RMB35.6 million for the year ended December
+ 31, 2024, to RMB820.6 million for the year ended December 31, 2025, becoming
+ UBTECH’s largest source of revenue. Our gross profit increased to RMB753.8 million for
+ the year ended December 31, 2025 from RMB374.0 million for the year ended December
+ 31, 2024. Our gross profit margin increased by 9 percentage points to 37.7% for the year
+ ended December 31, 2025 from 28.7% for the year ended December 31, 2024. Our loss
+ decreased to RMB789.8 million for the year ended December 31, 2025 from RMB1,159.9
+ million for the year ended December 31, 2024.
+
+
+
+
+                                             –2–
+In 2025, UBTECH continued to focus on the large-scale deployment of our robots in industrial
+manufacturing scenarios. The field trials for the Walker S series entered the new stage of
+group intelligence, where multiple robots collaboratively executed production-line-level tasks,
+linking together a series of workstation tasks such as workbin handling, SPS sorting, parts
+assembly, process material handling, and quality inspection. As at the end of 2025, UBTECH
+achieved an annualized production capacity of over 6,000 full-size embodied intelligent
+humanoid robots, and continued to lead the global embodied intelligent humanoid robot
+industry in terms of order volume, covering key fields such as automotive manufacturing,
+smart manufacturing, smart logistics, and embodied intelligent datacenters, marking the
+official transition of embodied intelligent humanoid robots from field trial to commercial
+
+In 2025, full-size embodied intelligent humanoid robot products and services for all
+scenarios achieved revenue of approximately RMB820 million, representing a year-on-
+year increase of approximately 2,203.7%; and achieved sales volume of 1,079 units,
+representing a year-on-year increase of 35,866.7%.
+
+      smart technology, talent cultivation, and algorithm validation, underwent a profound
+      transformation from a “programming teaching tool” to an “embodied smart research
+      foundation”. This advancement has promoted the development of an AI education
+      ecosystem and fostered interdisciplinary embodied smart technology talents for the
+      future. In 2025, sales of non-embodied intelligent humanoid robot products and services
+      reached 12,759 units.
+
+products and services, (ii) non-embodied intelligent humanoid robot products and services, (iii)
+other intelligent robot products and services; and (iv) other intelligent hardware devices. Our
+revenue in 2025 increased by 53.3% to RMB2,001.0 million compared to RMB1,305.4 million
+in 2024 owing to changes in revenue mix as detailed below.
+
+Revenue by products and services
+
+                                                                     Year ended 31 December
+                                                               2025                      2024
+                                                          Amount       % of         Amount         % of Year-on-Year
+                                                         RMB’000    Revenue        RMB’000      Revenue Change (%)
+
+Full-size embodied intelligent humanoid robot products
+  and services                                            820,557          41.1       35,619        2.7      2,203.7
+Non-embodied intelligent humanoid robot products and
+  services                                                 47,963           2.4       41,606        3.2         15.3
+Other intelligent robot products and services             628,656          31.4      756,580       58.0        (16.9)
+Other intelligent hardware devices                        499,207          24.9      468,998       35.9          6.4
+Others(Note)                                                4,616           0.2        2,558        0.2         80.5
+
+
+Total                                                    2,000,999        100.0    1,305,361      100.0         53.3
+
+
+Note: “Others” primarily included sales of raw materials and spare parts.
+
+
+
+
+                                                          – 24 –
+Our revenue attributable to full-size embodied intelligent humanoid robot products and
+services increased by approximately 2,203.7% from RMB35.6 million in 2024 to RMB820.6
+million in 2025, primarily due to the comprehensive acceleration of large-scale scenario-based
+applications, which enabled us to successfully convert our technological accumulation into
+large-scale order deliveries.
+
+Our revenue attributable to non-embodied intelligent humanoid robot products and services
+increased by 15.3% from RMB41.6 million in 2024 to RMB48.0 million in 2025, primarily
+due to the sales launch of new models.
+
+Our revenue attributable to other intelligent robot products and services decreased by 16.9%
+from RMB756.6 million in 2024 to RMB628.7 million in 2025, primarily due to the fact that
+certain projects under contract in 2025 for logistics intelligent robots and intelligent robotic
+services had not yet been delivered and accepted by the end of the year, resulting in a decrease
+in revenue.
+
+Our revenue attributable to other intelligent hardware devices increased by 6.4% from
+RMB469.0 million in 2024 to RMB499.2 million in 2025, primarily due to the continuous
+launch of new products driving revenue growth.
+
+Adjustments have been made on disclosure categories of revenue due to change in the
+segments. The breakdown of revenue by category for 2024 is shown in the table below:
+
+                                                                                      Year ended 31 December
+                                                                               2025                        2024
+                                                                         Amount        % of           Amount          % of Year-on-Year
+                                                                        RMB’000     Revenue          RMB’000       Revenue Change (%)
+
+Education smart robot     Full-size embodied smart humanoid robot
+  products and services     products and services                            61,039         3.0                –        –             –
+                          Non-embodied smart humanoid robot
+                            products and services                         24,367            1.2        33,568          2.6        (27.4)
+                          Other smart robot products and services        327,690           16.4       329,830         25.2         (0.6)
+
+
+                          Subtotal                                       413,096           20.6       363,398         27.8         13.7
+
+
+
+
+                                                                    – 25 –
+                                                                                       Year ended 31 December
+                                                                                 2025                       2024
+                                                                           Amount        % of          Amount         % of Year-on-Year
+                                                                          RMB’000     Revenue         RMB’000      Revenue Change (%)
+
+Logistics smart robot       Full-size embodied smart humanoid robot
+  products and services       products                                      45,134           2.3             –           –             –
+                            Other smart robot products and services        228,591          11.4       321,664        24.7         (28.9)
+
+
+                            Subtotal                                       273,725          13.7       321,664        24.7         (14.9)
+
+
+Other sector-tailored smart Full-size embodied smart humanoid robot
+  robot products and          products                                     714,384          35.7        35,619         2.7       1,905.6
+  services                  Other smart robot products and services         72,375           3.6       105,086         8.1         (31.1)
+
+
+                            Subtotal                                       786,759          39.3       140,705        10.8        459.2
+
+
+Consumer-level robots and Non-embodied smart humanoid robot
+  other hardware devices    products and services                           23,596           1.2         8,039         0.6        193.5
+                          Other smart hardware devices                     499,207          24.9       468,997        35.9          6.4
+
+
+                            Subtotal                                       522,803          26.1       477,036        36.5           9.6
+
+
+Others(Note)                Others(Note)                                       4,616         0.2         2,558         0.2          80.5
+
+
+Total                       Total                                         2,000,999        100.0      1,305,361      100.0          53.3
+
+
+Note: “Others” primarily included sales of raw materials and spare parts.
+
+Gross profit and gross profit margin
+
+Our gross profit increased by 101.6% from RMB374.0 million in 2024 to RMB753.8 million
+in 2025. Our gross profit margins were 37.7% and 28.7% in 2025 and 2024, primarily due to
+structural changes, as high-margin full-size embodied intelligent humanoid robot products and
+services became our largest source of revenue.
+
+consumed of RMB22 million.
+
+Credit impairment losses
+
+Our net credit impairment losses slightly decreased from RMB156.0 million in 2024 to
+RMB151.4 million in 2025. Credit impairment losses for the year are primarily due to delayed
+payments from certain government-related customers, and corresponding impairment was
+provided in 2025 on a prudent basis.
+
+
+Liquidity and capital resources
+
+Cash used in operation in 2025 was approximately RMB784.1 million (RMB833.6 million in
+2024). As of December 31, 2025, the Group had cash and cash equivalents of approximately
+RMB4,887.9 million (RMB1,191.0 million as of December 31, 2024) with approximately
+RMB1,123.0 million of external bank borrowings (RMB1,537.6 million as of December 31,
+2024).
+
+
+                                                          December 31,   December 31,
+Assets                                             Note          2025           2024
+
+Current assets
+ Cash at bank and on hand                                    4,918,605      1,223,715
+ Financial assets held for trading                              50,014         15,008
+ Notes receivables                                              39,764         36,819
+ Accounts receivable                                9        1,302,224        913,498
+ Prepayments                                                   125,226        117,801
+ Other receivables                                 10          128,346         26,435
+ Inventories                                                   576,526        460,500
+ Other current assets                                          136,253        112,417
+
+
+Total current assets                                         7,276,958      2,906,193
+
+
+Non-current assets
+ Long-term receivables                                         196,963        140,351
+ Long-term equity investments                                  149,211         23,352
+ Investment in other equity instruments                         66,987         49,795
+ Right-of-use assets                                            41,247         58,063
+ Fixed assets                                                  241,743        139,035
+ Construction in progress                                    1,742,139      1,308,779
+ Intangible assets                                             425,319        447,448
+ Goodwill                                                            –         10,351
+ Long-term prepaid expenses                                     24,251         28,635
+ Other non-current financial assets                              3,042              –
+ Other non-current assets                                       72,948         21,523
+
+
+Total non-current assets                                     2,963,850      2,227,332
+
+
+Total assets                                                10,240,808      5,133,525
+
+
+
+
+                                          – 33 –
+                                                             December 31,    December 31,
+Liabilities and Shareholders’ equity                  Note          2025            2024
+
+Current liabilities
+ Short-term borrowings                                11          622,858         793,365
+ Notes payable                                                     11,998               –
+ Accounts payables                                    12          701,444         547,808
+ Contract liabilities                                              91,119          61,425
+ Employee benefits payable                                        139,449         124,344
+ Taxes payable                                                    145,837          82,498
+ Other payables                                                   537,544         391,094
+ Non-current liabilities to be settled within
+
+
+     In 2025, no customers contributed more than 10% of the total revenue of the Group.
+
+
+
+
+                                                  – 36 –
+     In 2024, the revenue contributed by two customers which individually contributed more than 10% of
+     the total revenue of the Group amounted to RMB436,945,000 in total, representing 33% of the Group’s
+     revenue.
+
+9.   ACCOUNTS RECEIVABLES
+
+                                                                                December 31,     December 31,
+                                                                                       2025             2024
+
+     Accounts receivables                                                           1,841,662        1,311,563
+     Less: Provision for bad debts                                                   (539,438)        (398,065)
+
+
+                                                                                    1,302,224          913,498
+
+
+
+
+                                                    – 38 –
+      (a)   The ageing analysis of accounts receivables by invoice date is as follows:
+
+                                                                                 December 31,       December 31,
+                                                                                        2025               2024
+
+            Within 6 months                                                              890,612         613,709
+            6 months to 1 year                                                           167,170         102,805
+            1 to 2 years                                                                 272,544         251,584
+            2 to 3 years                                                                 169,068         262,588
+            Over 3 years                                                                 342,268          80,877
+
+
+                                                                                     1,841,662         1,311,563
+
+                                                                        December 31,               in the December 31,
+                                                                               2024          current year        2025
+
+      Share capital                                                             431,623             71,778           503,401
+
+
+                                                                                               Issuance of
+                                                                                               new shares
+                                                                         December 31,               in the     December 31,
+                                                                                2023          current year            2024
+
+      Share capital                                                             417,851             13,772           431,623
+
+
+      In February 2025, the Company issued a total of 10,155,099 shares to placees through private placing at
+      the price of HK$90.00 per share, raising a total of RMB807,900,000, of which RMB10,155 thousand was
+      included in share capital and RMB797,745 thousand was included in share premium.
+
+      In July 2025, the Company issued a total of 30,155,450 shares to placees through private placing at the
+      price of HK$82.00 per share, raising a total of RMB2,194,565,000, of which RMB30,155 thousand was
+      included in share capital and RMB2,164,410 thousand was included in share premium.
+
+      In December 2025, the Company issued a total of 31,468,000 shares to placees through private placing at
+      the price of HK$98.80 per share, raising a total of RMB2,777,369,000, of which RMB31,468 thousand
+      was included in share capital and RMB2,745,901 thousand was included in share premium.
+
+
+SOURCE: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0414/2026041401168.pdf (Annual Report 2025)
+     MAJOR CUSTOMERS AND SUPPLIERS
+     The aggregate revenue attributable to the Group’s largest customer for the year ended December 31, 2025
+     accounted for approximately 9.7% (2024: 14.4%) of the Group’s total revenue. The aggregate revenue attributable to
+     the Group’s five largest customers for the year ended December 31, 2025 accounted for approximately 31.0% (2024:
+     34.3%) of the Group’s total revenue.
+
+             Sub-total of cash outflow used in
+               operating activities                                      (2,542,119)     (1,907,733)   (1,912,524)   (1,346,049)
+
+
+             Net cash flows used in operating
+               activities                                    4(50)        (784,111)       (883,636)    (1,323,603)    (787,599)
+
+The Company was incorporated in the PRC as a limited liability company on March 31, 2012 and converted into a
+joint stock company with limited liability on March 29, 2019. The H Shares were listed on the Main Board of the Stock
+Exchange on December 29, 2023.
+

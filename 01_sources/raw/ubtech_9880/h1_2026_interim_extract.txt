@@ -1,0 +1,386 @@
+SOURCE: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0828/2026082801691.pdf (UBTech H1 2026 interim results, 2026-08-28) and https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0924/2026092401451.pdf (Interim Report 2026). Extracted 2026-12-06.
+FINANCIAL SUMMARY
+
+For the six months ended June 30, 2026, our:
+
+• Revenue was RMB1,269.1 million, representing a significant year-on-year increase of
+  104.2% (same period last of year: RMB621.5 million);
+
+• Revenue from full-size embodied intelligent humanoid robot products and services grew
+  rapidly by 1,445.0% to RMB590.3 million (same period of last year: RMB38.2 million);
+
+• Overall gross profit increased significantly by 160.9% year-on-year to RMB566.9 million
+  (same period of last year: RMB217.3 million);
+
+• Overall gross profit margin was 44.7%, representing a year-on-year increase of 9.7 (same
+  period of last year: 35.0%); and
+
+• Loss for the period decreased by 23.0% year-on-year to RMB338.8 million (same period
+  of last year: RMB440.0 million).
+
+
+
+
+                                                   –1–
+FINANCIAL SUMMARY
+
+                                           For the six months ended June 30,
+                                                       2026            2025
+                                                 RMB’000           RMB’000
+                                               (Unaudited)       (Unaudited)
+
+Revenue                                         1,269,130           621,460
+Gross profit                                      566,878           217,312
+Operating loss                                   (279,093)         (439,067)
+Loss for the period                              (338,827)         (439,989)
+
+
+Add:
+
+Total                                                           1,269,130              100.0%          621,460      100.0%        104.2%
+
+
+Due to changes in the business segments, adjustments have been made to the revenue
+disclosure categories. The breakdown of revenue in accordance with the categorisation
+adopted for the six months ended June 30, 2025 is set out in the table below:
+
+                                                                                 For the six months ended June 30,
+                                                                                2026                          2025
+                                                                          Amount      % of Total        Amount     % of Total Year-on-Year
+                                                                         RMB’000        Revenue       RMB’000       Revenue        Change
+
+Education smart robot     Full-size embodied intelligent humanoid
+  products and services     robot products and services                       21,247            1.7%        1,121      0.2%       1,795.4%
+                          Non-embodied intelligent humanoid robot
+                            products and services                              4,046            0.3%       11,610      1.9%        (65.2%)
+                          Other smart robot products and services             96,726            7.6%      227,088     36.5%        (57.4%)
+
+
+                          Subtotal                                        122,019               9.6%      239,819     38.6%        (49.1%)
+
+
+
+
+                                                                    –3–
+                                                                                For the six months ended June 30,
+                                                                               2026                          2025
+                                                                         Amount      % of Total        Amount     % of Total Year-on-Year
+                                                                        RMB’000        Revenue       RMB’000       Revenue        Change
+
+Logistics smart robot       Full-size embodied intelligent humanoid
+  products and services       robot products and services                         –      0.0%          2,045          0.3%       (100.0%)
+                            Other smart robot products and services         137,056     10.8%         54,118          8.7%        153.3%
+
+
+                            Subtotal                                        137,056     10.8%         56,163          9.0%        144.0%
+
+
+Other sector-tailored smart Full-size embodied intelligent humanoid
+  robot products and          robot products and services                   569,052     44.8%         35,040          5.6%      1,524.0%
+  services                  Non-embodied intelligent humanoid robot
+                              products and services                               –      0.0%          7,152          1.2%       (100.0%)
+                            Other smart robot products and services          11,972      1.0%         21,608          3.5%        (44.6%)
+
+
+                            Subtotal                                        581,024     45.8%         63,800         10.3%        810.7%
+
+
+Consumer-level robots and Non-embodied intelligent humanoid robot
+  other hardware devices    products and services                            28,679      2.3%          8,084          1.3%        254.8%
+                          Other smart hardware devices                      259,377     20.4%        251,967         40.5%          2.9%
+
+
+                            Subtotal                                        288,056     22.7%        260,051         41.8%         10.8%
+
+
+Garden machinery,           Garden machinery, automotive and
+  automotive and              hydraulic components
+  hydraulic components                                                      139,176     11.0%              –          0.0%              –
+
+
+Others(Note2)                                                                 1,799      0.1%           1,627         0.3%         10.6%
+
+
+Total                                                                   1,269,130      100.0%        621,460        100.0%        104.2%
+
+
+Notes:
+
+(1)       Interest expenses included interest expenses arising from borrowings (net of capitalised amounts) and
+     for embodied humanoid robot during the design stage, while continuously optimising
+     manufacturing processes and full-dimensional testing and verification of components,
+     modules, and complete robots. We overcame the quality and delivery challenges in the
+     mass production of full-sized embodied humanoid robots, providing strong support to the
+     achievement of annual production target of 10,000 units and the fulfilment of customer
+     orders across multiple industries.
+
+I.   Full-size embodied intelligent humanoid robot products and services
+
+     For the first half of 2026, full-size embodied intelligent humanoid robot products and
+     services for all scenarios achieved revenue of RMB590.3 million, representing a year-
+     on-year increase of 1,445.0%; achieved sales volume of 921 units, representing a year-
+     on-year increase of 1,946.7%.
+
+       stronger technical support for the task execution of humanoid robots in industrial,
+       commercial and multi-scenario services.
+
+MANAGEMENT DISCUSSION AND ANALYSIS
+
+Revenue
+
+Gross Profit and Gross Profit Margin
+
+As a result of foregoing, our overall gross profit for the six months ended June 30, 2026 was
+RMB566.9 million, representing an increase of 160.9% as compared with RMB217.3 million
+for the six months ended June 30, 2025. For the six months ended June 30, 2026, our overall
+gross margin was 44.7%, representing an increase of 9.7 percentage points from 35.0% for
+the six months ended June 30, 2025. This was primarily attributable to changes in our revenue
+structure, with an increased proportion of revenue generated from our full-size embodied
+smart humanoid robot products and services, which have a higher gross profit margin.
+
+Selling Expenses
+
+We had credit impairment losses of RMB91.1 million for the six months ended June 30, 2026 as
+compared to a credit impairment losses of RMB1.3 million for the six months ended June 30,
+2025, primarily due to changes from the external rating method to the migration rate method
+of the Company since the end of 2025 to determine the expected credit loss rate, thereby
+resulting in a year-on-year increase in the provision for credit impairment losses.
+
+Other Income
+
+
+                                                     – 24 –
+Liquidity and Capital Resources
+
+Cash at Bank and on Hand
+
+
+Current assets
+ Cash at bank and on hand                                   2,381,213      4,918,605
+ Financial assets held for trading                            270,055         50,014
+ Notes receivables                                             10,464         39,764
+ Accounts receivable                                9       1,679,607      1,302,224
+ Financing receivables                                         21,443              –
+ Prepayments                                                  174,627        125,226
+ Other receivables                                 10          32,356        128,346
+ Inventories                                                  985,473        576,526
+ Other current assets                                         133,090        136,253
+
+
+Total current assets                                        5,688,328      7,276,958
+
+
+Non-current assets
+ Long-term receivables                                        247,183        196,963
+ Long-term equity investments                                 119,264        149,211
+ Investment in other equity instruments                        78,533         66,987
+ Right-of-use assets                                           40,907         41,247
+ Fixed assets                                                 843,298        241,743
+ Construction in progress                                   1,843,157      1,742,139
+ Intangible assets                                            717,904        425,319
+ Goodwill                                          15       1,123,510              –
+ Long-term prepaid expenses                                    23,950         24,251
+ Deferred tax assets                                            9,120              –
+ Other non-current financial assets                             3,042          3,042
+ Other non-current assets                                     104,560         72,948
+
+
+Total non-current assets                                    5,154,428      2,963,850
+
+
+Total assets                                               10,842,756     10,240,808
+
+
+
+
+                                          – 35 –
+                                                                   June 30,    December 31,
+Liabilities and Shareholders’ equity                     Note         2026            2025
+                                                                (Unaudited)       (Audited)
+
+Current liabilities
+ Short-term borrowings                                   11         383,256         622,858
+ Notes payable                                                       10,823          11,998
+ Accounts payables                                       12         883,795         701,444
+ Contract liabilities                                               133,345          91,119
+ Employee benefits payable                                           92,452         139,449
+ Taxes payable                                                      128,875         145,837
+ Other payables                                                     490,633         537,544
+
+For the six months ended June 30, 2026, the revenue contributed by one customer of the Group which
+individually contributed more than 10% of the total revenue of the Group, amounted to RMB308,543,000
+in total, representing 24% of the Group’s revenue.
+
+For the six months ended June 30, 2025, no single customer contributed more than 10% of the total
+revenue of the Group.
+9.   ACCOUNTS RECEIVABLES
+
+                                                                                    June 30,    December 31,
+                                                                                       2026            2025
+                                                                                 (Unaudited)       (Audited)
+
+     Accounts receivables                                                          2,225,064        1,841,662
+     Less: provision for bad debts                                                  (545,457)        (539,438)
+
+
+                                                                                   1,679,607        1,302,224
+
+
+     The ageing analysis of accounts receivable by invoice date is as follows:
+
+                                                                                    June 30,    December 31,
+                                                                                       2026            2025
+                                                                                 (Unaudited)       (Audited)
+
+     Within 6 months                                                                 957,048          890,612
+     6 months to 1 year                                                              500,116          167,170
+     1 to 2 years                                                                    225,449          272,544
+     2 to 3 years                                                                    294,958          169,068
+     Over 3 years                                                                    247,493          342,268
+
+
+                                                                                   2,225,064        1,841,662
+
+
+--- Interim Report cash flow and receivables by customer type
+                                                        Notes    June 30, 2026    June 30, 2025    June 30, 2026    June 30, 2025
+                                                                 Consolidated      Consolidated        Company          Company
+                                                                   (Unaudited)      (Unaudited)      (Unaudited)      (Unaudited)
+
+      I.   Cash flows used in operating activities
+           Cash received from sales of goods or
+             rendering of services                                   1,107,673         632,173           535,258         410,604
+           Refund of taxes and surcharges                               17,786           8,059                 –                –
+           Cash received relating to other
+             operating activities                       4 (50)          65,210          65,505            53,820         103,036
+
+
+             Sub-total of cash inflows from
+               operating activities                                  1,190,669         705,737           589,078         513,640
+
+
+           Cash paid for purchase of goods and
+             receipt of labor services                              (1,091,790)       (525,181)         (768,000)       (440,845)
+           Cash paid to and on behalf of employees                    (542,610)       (394,912)         (335,302)       (256,944)
+           Payments of various taxes                                   (54,136)         (37,149)          (3,840)            (609)
+           Cash paid relating to other
+             operating activities                       4 (50)        (251,623)       (119,309)         (410,570)         (52,832)
+
+
+             Sub-total of cash outflows from
+               operating activities                                 (1,940,159)      (1,076,551)      (1,517,712)       (751,230)
+
+
+           Net cash flows used in
+             operating activities                       4 (50)        (749,490)       (370,814)         (928,634)       (237,590)
+
+
+
+                                                                June 30, 2026                                  December 31, 2025
+                                                      Book balance       Provision for bad debts     Book balance         Provision for bad debts
+                                                                 % of                                             % of
+                                                                 total                   % of                     total                     % of
+                                                    Amount    balance      Amount provision        Amount      balance     Amount       provision
+
+                         Provision on an
+                           individual basis (i)     677,545      30%      (455,655)    67.25%      590,345        32%     (455,351)      77.13%
+                         Provision on a
+                           collective basis (ii) 1,547,519       70%       (89,802)     5.80% 1,251,317           68%       (84,087)      6.72%
+
+
+                                                  2,225,064   100.00%     (545,457)    24.51% 1,841,662          100%     (539,438)      29.29%
+                                                             Interim Report 2026    UBTECH ROBOTICS CORP LTD               93
+
+
+4   NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+    (4)   Accounts receivables (Continued)
+          (b)   Provision for bad debts (Continued)
+                (i)    Provision for bad debts made on an individual basis for accounts receivable is analysed as
+                       follows:
+
+                       For the six months ended June 30, 2026, the accounts receivable overdue over one year of
+                       the Group are approximately RMB677,545,000 (December 31, 2025: RMB590,345,000). The
+                       Group provided estimated credit loss on an individual basis as its credit risk characteristics
+                       were significantly different. The Group has evaluated the cash flows that might be collected
+                       under different scenarios and recognised the difference of RMB455,655,000 (December 31,
+                       2025: RMB455,351,000), of which RMB71,035,000 (December 31, 2025: RMB75,220,000)
+                       was included in profit or loss for the current period, between the present value of the cash
+                       flows that might be collected and the cash flows receivable according to the contract as
+                       provision for bad debts.
+
+
+                (ii)   Provision for bad debts made on a collective basis for accounts receivable is analysed as
+                       follows:
+
+                       Portfolio 1 Government and state-owned enterprise customers:
+
+
+                                                                               June 30, 2026
+                                                            Book balance            Provision for bad debts
+                                                                                      Life time
+                                                                              expected credit
+                                                                   Amount             loss rate             Amount
+                                                               (Unaudited)                              (Unaudited)
+
+                        Within 1 year                              539,704               3.54%               (19,094)
+                        1 to 2 years                                68,542               6.12%                 (4,196)
+                        2 to 3 years                                    304              6.91%                    (21)
+                        Over 3 years                                  1,437            39.53%                    (568)
+
+
+                                                                   609,987                                   (23,879)
+94   UBTECH ROBOTICS CORP LTD             Interim Report 2026
+
+
+
+
+     NOTES TO THE FINANCIAL STATEMENTS
+     For the six months ended June 30, 2026
+     (All amounts in RMB’000 unless otherwise stated)
+
+
+     4     NOTES TO THE CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+           (4)   Accounts receivables (Continued)
+                 (b)   Provision for bad debts (Continued)
+                       (ii)   Provision for bad debts made on a collective basis for accounts receivable is analysed as
+                              follows: (Continued)
+
+                                                                                   December 31, 2025
+                                                                   Book balance           Provision for bad debts
+                                                                                            Lifetime
+                                                                                     expected credit
+                                                                        Amount             loss rate           Amount
+                                                                       (Audited)                              (Audited)
+
+                                Within 1 year                           551,602              4.95%              (27,280)
+                                1 to 2 years                            159,399              8.63%              (13,759)
+                                2 to 3 years                             25,012             10.10%                  (2,525)
+                                Over 3 years                              1,566             19.22%                    (301)
+
+
+                                                                        737,579                                 (43,865)
+
+
+                              Portfolio 2 Non-government and non-state-owned enterprise customers:
+
+
+                                                                                     June 30, 2026
+                                                                 Book balance           Provision for bad debts
+                                                                                           Lifetime
+                                                                                   expected credit
+                                                                       Amount             loss rate            Amount
+                                                                    (Unaudited)                           (Unaudited)
+
+                                Within 1 year                           690,735              7.42%             (51,276)
+                                1 to 2 years                             19,229             37.42%                  (7,196)
+                                2 to 3 years                              1,449             53.35%                   (773)
+                                Over 3 years                                178             84.83%                   (151)
+
+
+                                                                        711,591                                (59,396)
+                                                               Interim Report 2026      UBTECH ROBOTICS CORP LTD               95
+
+
+
+
+--- Monthly return Nov 2026 (2026120301383.pdf): H shares closing 440,148,059; Domestic shares closing 65,212,046

@@ -1,0 +1,78 @@
+SOURCES: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0330/2026033001520.pdf (Dobot FY2025 results); https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0824/2026082400904.pdf (H1 2026). Extracted 2026-12-06.
+
+
+  In 2025, we recorded a revenue of RMB492 million, representing a year-on-year increase of
+  31.7%; Net loss amounted to RMB84 million, narrowing by 11.9% year-on-year, R&D investment
+  amounted to RMB115 million, representing a year-on-year increase of 59.7%, which was
+  attributable to our increased R&D investment in embodied AI.
+
+
+
+  Revenue from sales of embodied AI robots
+
+  For the Year, the Group’s revenue from sales of embodied AI robots was approximately RMB20.0
+  million (2024: RMB3.9 million), representing an increase of approximately 418.8% as compared
+  to the previous year. In 2025, we successfully started to deploy our humanoid robots and multi-
+  legged robots in scenarios including automotive industry chains, commercial services, education
+  and research, coupled with the expansion of sales channels for the X-trainer series during the
+
+
+        Financial condition
+
+        Shareholders’ equity increased from RMB967.3 million as of 31 December 2024 to RMB2,622.6
+        million as of 31 December 2025, mainly due to the placings in 2025, which increased the share
+        capital and share premium by RMB1,705.9 million, and share-based payment of RMB34.4 million
+        in 2025, partially offset by the loss for the Year of RMB84.0 million.
+
+USE OF PROCEEDS FROM THE GLOBAL OFFERING
+
+The Company was listed on the Stock Exchange on 23 December 2024 (the “Listing Date”) and had
+a total of 353,843,147 H shares in issue (the “H Shares”) with a nominal value of RMB1.00 each as
+at the Listing Date, among which, (i) 313,843,147 H Shares were converted from domestic shares of
+
+The Company has conducted two rounds of placing under the General Mandate during the
+Reporting Period, namely (i) the placing of 19,100,000 new H Shares of an aggregate nominal value
+of RMB19,100,000 at the placing price of HK$54.3 per H Share pursuant to the placing agreement
+entered into among the Company, UBS AG Hong Kong Branch and Guotai Junan Securities (Hong
+Kong) Limited (the “First Placing”) on 15 July 2025; and (ii) the placing of 16,660,000 new H Shares
+of an aggregate nominal value of RMB16,660,000 at the placing price of HK$46.8 per H Share
+pursuant to the placing agreement entered into between the Company and UBS AG Hong Kong
+Branch (the “Second Placing”) on 6 November 2025 (together with the First Placing, the “Placings”).
+
+                                                      For the six months ended
+                                                               30 June
+                                                             2026           2025                        Change
+                                                     RMB million     RMB million                            %
+
+ Revenue                                                       316.3               153.1          +106.6%
+                                                                                                       +0.4
+                                                                                                 percentage
+ Gross profit margin (%)                                        47.4                47.0             points
+                                                                                                       +5.4
+ Research and development expenses as                                                            percentage
+   a percentage of revenue (%)                                  32.1                26.7             points
+
+ Loss for the period                                          (107.9)              (40.9)          +163.8%
+ Adjusted loss for the period                                  (64.0)              (22.9)          +179.5%
+
+ Revenue from industrial settings business                     196.6                81.1          +142.4%
+ Revenue from industrial settings                                                                      +9.6
+   business as a percentage of                                                                   percentage
+   product sales revenue (%)                                    62.8                53.2             points
+
+ Revenue from embodied AI robots
+   business                                                     45.2                  2.1        +2,052.4%
+ Revenue from embodied AI robots                                                                      +12.9
+   business as a percentage of                                                                   percentage
+   revenue (%)                                                  14.3                  1.4            points
+
+
+     Revenue from sales of embodied AI robots
+
+     Our revenue from sales of embodied AI robots increased by 2,052.4% from
+     RMB2.1 million for the six months ended 30 June 2025 to RMB45.2 million for
+     the six months ended 30 June 2026, primarily due to the full acceleration of the
+     commercialization of our embodied AI, the successful deployment of humanoid
+     robots in diverse application scenarios across industrial manufacturing, scientific
+     research and education, and commercial retail, and the rapid growth in sales of our
+     multi-legged robot products.

@@ -1,0 +1,85 @@
+SOURCES: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0319/2026031900927.pdf (Horizon FY2025 results); https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0831/2026083101009.pdf (H1 2026). Extracted 2026-12-06.
+ended December 31, 2025 and 2024:
+
+                                                         Year ended December 31,
+                                                  2025                             2024
+                                                        % of total                      % of total
+                                           Amount        revenues         Amount          revenues
+                                            (in thousands of RMB, except for percentages)
+
+Automotive solutions
+  Product solutions                      1,622,274           43.2%           664,237           27.9%
+  License and services                   1,934,913           51.4%         1,647,466           69.1%
+
+    Subtotal                             3,557,187           94.6%         2,311,703           97.0%
+
+Non-Automotive solutions                   201,081            5.4%            71,851            3.0%
+
+Total revenues                           3,758,268            100%         2,383,554            100%
+
+Revenues from automotive solutions increased by 53.9% year-on-year to RMB3,557.2 million for
+the year ended December 31, 2025. This growth was driven by:
+
+•      Revenues from product solutions increased by 144.2% year-on-year to RMB1,622.3 million
+       for the year ended December 31, 2025. Driven by customers’ strong recognition and demand
+       for our product solutions powered by our Journey® 6 series processing hardware, including
+       the successful mass production and deployment of our full-scenario urban NOA solution
+       (HSD) in the final quarter of 2025, delivery volume of our highway and urban NOA-capable
+       product solutions increased to almost five fold. This rapid growth in deliveries of advanced
+       NOA solutions drove a 38.8% increase in total automotive-graded shipments, while also
+       lifting average selling price by more than 75% compared to 2024.
+
+•      Revenues from license and services increased by 17.4% year-on-year to RMB1,934.9 million
+       for the year ended December 31, 2025, primarily due to the revenue growth from more IP
+       licensing arrangements. As a result of our continued pursuit of a holistic approach integrating
+       hardware and software, and increased R&D investments of intelligent assisted driving
+       technologies, we have greatly enriched our portfolio of technologies, that can be flexibly
+       selected and seamlessly integrated into customers own products. In particular, more tier-one
+       supplier customers obtained our IP licenses in 2025, primarily contributing to the overall
+       license and service revenue growth.
+
+Revenues from non-automotive solutions increased by 179.9% year-on-year to RMB201.1 million
+for the year ended December 31, 2025. Our non-automotive business primarily provides processing
+hardware and robot developer kits to a wide range of non-automotive customers and developers.
+The year-on-year revenue increase mainly comprised of an increase in non-automotive processing
+hardware and peripheral devices by RMB94.0 million.
+Events after the Reporting Period and Inside Information
+
+During the Reporting Period, D-Robotics was a subsidiary of the Company. Taking into account
+that (1) since the listing of the Company, due to the continuous financing of D-Robotics, the
+Company’s holdings of D-Robotics’ issued share capital have been passively diluted from nearly
+70% at the time of the Company’s listing to approximately 40%; and (2) D-GUA Brother LP,
+the employee stock ownership platform of D-Robotics, currently intends to terminate the acting-
+in-concert agreement entered into with Horizon Together Holding Ltd. (“Horizon Together”),
+a wholly owned subsidiary of the Company, while the Company’s founders currently intend to
+withdraw the power of attorney granted to Horizon Together in relation to the appointment of
+the board members of D-Robotics. Based on the requirements of IFRS, upon the signing of the
+above documents, the Company will no longer have control over D-Robotics, and consequently,
+D-Robotics will no longer be accounted for as a subsidiary of the Company (“Deconsolidation”).
+However, the Company will retain its status as the largest shareholder and account for D-Robotics
+as an associate of the Company.
+
+    design and manufacture devices and appliances with enhanced levels of intelligence.
+
+    The Company completed the initial public offering (the “IPO”) and had its shares listed on the Main Board of
+    The Stock Exchange of Hong Kong Limited on October 24, 2024.
+
+
+Note
+       Following the deconsolidation of D-Robotics effective on March 31, 2026, the related deconsolidation gain and
+       D-Robotics’ operating results are reported in profit/(loss) from discontinued operations. The comparative figures
+       for the six months ended June 30, 2025 were re-presented to conform with the Reporting Period’s presentation.
+Adhering to the “ ARM+Android ” business model and accelerating expansion beyond
+automotive. The Company has consistently pursued its “ARM+Android” open business model. By
+licensing core underlying technologies to customers and ecosystem partners, the Company supports
+its customers’ independent development at the hardware, algorithm, software, and even system
+levels, fostering shared growth together with its ecosystem partners. The value of this model is not
+only reflected in the automotive field but has also made positive progress in the broader robotics/
+physical AI field. During the Reporting Period, the Company has, through partners, exported
+technologies to a diverse range of edge computing platforms, including embodied intelligence,
+unmanned logistics vehicles, home intelligent agents and electric two-wheelers, further broadening
+the application scope of the Company’s underlying technologies. For example, through its material
+associate, D-Robotics, the Company has empowered over 100 downstream robot categories,
+serving over 400 customers and covering more than half of the embodied intelligence companies in
+China.
+
