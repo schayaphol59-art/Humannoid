@@ -1,0 +1,11 @@
+indicator_id,indicator,hypotheses,signal_direction,threshold,cadence,source,latest_value,latest_date,claim_ids
+I-01,Global humanoid shipments by deployment level (shipment vs productive deployment),H0;H12,higher productive share rejects H12,>40% productive share,quarterly,research firms + prospectuses,,,
+I-02,Humanoid ASP by comparable spec (CN vs West),H2;H4;H1a,falling ASP supports H2,-15%/yr,quarterly,list prices / contracts,,,
+I-03,Effective cost per productive hour vs local wage,H0,below wage rejects H0,< wage incl. supervision,semiannual,03_economics model,,,
+I-04,Repeat orders >=100 units for productive work (named customer),H0;H12,occurrence rejects H0/H12,2 independent cases,monthly,filings/announcements,,,
+I-05,OEM gross margins (filings),H4,sustained >35% at scale rejects H4,>35%,semiannual,filings,,,
+I-06,Component prices (harmonic reducer / roller screw / F-T sensor) CN vs import,H5,price gap closing weakens H5,<60% of import price,quarterly,1688/broker reports,,,
+I-07,Policy stage progression of tracked Chinese companies (S5->S7),H12;H14,S7 evidence strengthens China thesis,first S7 evidence,monthly,Policy_to_Equity_Map,,,
+I-08,Count of Chinese humanoid OEMs / funding rounds / IPO filings,H13,rising count + price war = late capital cycle,n/a,quarterly,NDRC/MIIT/media,,,
+I-09,US/EU restrictive actions naming humanoids or components,H6,occurrence confirms H6,first action,monthly,Federal Register/BIS/EU OJ,,,
+I-10,Valuation of humanoid concept basket vs implied volumes,H10;H13,implied volumes >> base case = overpriced,n/a,quarterly,07_valuation reverse DCF,,,
